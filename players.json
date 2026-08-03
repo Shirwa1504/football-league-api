@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Lamine Yamal",
+        "player_id": 2,
+        "age": 19,
+        "team": 2,
+        "position": "RW",
+        "kit_number": 11
+    },
+    {
+        "name": "Bukayo Saka",
+        "player_id": 3,
+        "age": 25,
+        "team": 3,
+        "position": "RW",
+        "kit_number": 7
+    },
+    {
+        "name": "Erling Haaland",
+        "player_id": 1,
+        "age": 25,
+        "team": 1,
+        "position": "ST",
+        "kit_number": 9
+    },
+    {
+        "name": "Cole Palmer",
+        "player_id": 4,
+        "age": 24,
+        "team": 4,
+        "position": "CAM",
+        "kit_number": 10
+    }
+]
